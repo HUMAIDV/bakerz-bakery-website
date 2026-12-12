@@ -1,4 +1,3 @@
-
 const menuToggle = document.querySelector("#menu-toggle");
 const navbar = document.querySelector("#navbar");
 
@@ -124,7 +123,6 @@ contactForm.addEventListener("submit", function (event) {
     setTimeout(() => {
         formFeedback.textContent = ""
     }, 5000)
-
 });
 
 // ----------------------------------------------------------------------------
@@ -157,29 +155,22 @@ const thumbnailButtons = document.querySelectorAll(".gallery-thumb");
 let currentIndex = 0;
 
 thumbnailButtons.forEach(function (button) {
-
     const selectedIndex = Number(button.dataset.index);
     button.classList.toggle("active", currentIndex === selectedIndex)
 })
 
-
 function showImage(index) {
     currentIndex = index;
-
 
     galleryImage.src = galleryImages[currentIndex].src;
     galleryImage.alt = galleryImages[currentIndex].alt;
 
-    galleryCounter.textContent =
-        `${currentIndex + 1} / ${galleryImages.length}`;
-
+    galleryCounter.textContent = `${currentIndex + 1} / ${galleryImages.length}`;
 
     thumbnailButtons.forEach(function (button) {
-
         const selectedIndex = Number(button.dataset.index);
         button.classList.toggle("active", currentIndex === selectedIndex)
     })
-
 }
 
 nextButton.addEventListener("click", function () {
@@ -188,16 +179,11 @@ nextButton.addEventListener("click", function () {
 });
 
 prevButton.addEventListener("click", function () {
-    const prevIndex =
-        (currentIndex - 1 + galleryImages.length) % galleryImages.length;
-
-
+    const prevIndex = (currentIndex - 1 + galleryImages.length) % galleryImages.length;
     showImage(prevIndex);
-
 });
 
 thumbnailButtons.forEach(function (button) {
-
     const selectedIndex = Number(button.dataset.index);
 
     button.addEventListener("click", function () {
@@ -221,11 +207,8 @@ galleryImage.addEventListener("click", function () {
     lightboxImage.src = galleryImage.src;
     lightboxImage.alt = galleryImage.alt;
 
-
     lightbox.classList.remove("hidden");
     lightbox.classList.add("flex");
-
-
 });
 
 lightboxClose.addEventListener("click", function () {
@@ -269,9 +252,9 @@ faqQuestions.forEach(function (question) {
             answer.classList.remove('max-h-40', 'opacity-100', 'pb-5');
         }
 
-        question.setAttribute("aria-expanded", String(!isExpanded));
-
         icon.textContent = isExpanded ? "+" : "−";
+        
+        question.setAttribute("aria-expanded", String(!isExpanded));
     });
 });
 

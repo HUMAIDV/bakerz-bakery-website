@@ -23,23 +23,19 @@
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
 
-
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-
 </head>
 
 <body>
-    <header>
+    <header class="shadow-">
         <span id="logo">
             <div id="logo-img" class="max-w-10 sm:max-w-15 rounded-full">
                 <img src="images/logo1.png" alt="Logo">
             </div>
-            <a href="#home"><i>Bakerz</i></p>
+            <a href="#home"><i>Bakerz</i></a>
         </span>
 
-
         <div id="right">
-
             <nav id="navbar">
                 <a href="#menu" class="navItem hover">Menu</a>
                 <a href="#gallery" class="navItem hover">Gallery</a>
@@ -47,12 +43,10 @@
                 <a href="#location" class="navItem hover">Visit</a>
             </nav>
             <a href="#contact" class="navItem btn">Pre-Order</a>
-            <button id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navbar"
-                type="button">
+            <button id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navbar" type="button">
                 <i class="fa-solid fa-bars-staggered"></i>
             </button>
         </div>
-
 
     </header>
 
@@ -90,7 +84,6 @@
 
         <!-- ---------------------------------------------------------------------------- -->
         <section id="menu" class="py-16 px-6 bg-amber-600 w-screen relative left-1/2 -translate-x-1/2">
-            <!-- <section id="menu" class="py-16 px-6 bg-amber-300"> -->
 
             <div class="max-w-6xl mx-auto text-center">
 
@@ -102,7 +95,7 @@
                     Freshly baked happiness in every bite.
                 </p>
 
-                <div class="flex flex-wrap justify-center gap-4  mb-10 text-sm md:text-lg">
+                <div class="flex flex-wrap justify-center gap-2 sm:gap-4 mb-10 text-sm md:text-lg">
                     <button class="filter-btn active" data-category="all">
                         All
                     </button>
@@ -328,7 +321,6 @@
                 aria-label="Close enlarged image">
                 &times;
             </button>
-
 
             <img id="lightbox-image" src="" alt=""
                 class=" max-h-[85vh] min-w-[65vw] rounded-3xl object-contain shadow-2xl">
